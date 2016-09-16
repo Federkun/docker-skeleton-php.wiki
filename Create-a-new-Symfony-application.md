@@ -9,7 +9,7 @@ $ cp .env.dist .env
 ```
 
 ```bash
-$ rm -f ./app/* && docker-compose run --rm -u $(id -u):$(id -g) php composer create-project symfony/framework-standard-edition ./
+$ rm -f ./app/* && docker-compose run --rm php composer create-project symfony/framework-standard-edition ./
 ```
 
 ```bash
