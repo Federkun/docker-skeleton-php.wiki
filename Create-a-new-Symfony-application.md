@@ -21,7 +21,7 @@ Then you can use Composer to ease the creation of a new symfony project:
 $ rm -f app/* && docker-compose run --rm -u $(id -u):$(id -g) php composer create-project symfony/framework-standard-edition .
 ```
 
-As from [Symfony3.2](https://github.com/symfony/symfony/commit/1bcade56e6a9bdb770463a6dc9a032a766b196c4) you can use the value of the environment variables into you service container configuration, using the notation `%env(MYSQL_DATABASE)%`:
+As from [Symfony3.2](https://github.com/symfony/symfony/commit/1bcade56e6a9bdb770463a6dc9a032a766b196c4) you can use the value of the environment variables into you service container configuration, using the `%env(MYSQL_DATABASE)%` notation:
 
 ![Symfony config](http://i.imgur.com/4VeokyU.png)
 
@@ -56,3 +56,13 @@ You can start the containers now:
 ```bash
 $ docker-compose up -d
 ```
+
+***
+
+## F.A.Q.
+
+- How can I use Symfony's console?
+
+    ```bash
+    $ docker-compose run --rm php bin/console
+    ```
