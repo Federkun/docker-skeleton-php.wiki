@@ -63,6 +63,14 @@ $ docker-compose up -d
 
 - How can I use Symfony's console?
 
+    Symfony 3:
+
     ```bash
     $ docker-compose run --rm php bin/console
+    ```
+
+    Symfony 2:
+
+    ```bash
+    $ docker-compose run --rm php app/console
     ```
