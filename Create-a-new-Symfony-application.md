@@ -1,4 +1,4 @@
-This document contains information on how creating a Symfony application in less than 5 minutes.
+This document contains information on how creating a Symfony application with Docker in less than 5 minutes.
 
 ## Installation
 
